@@ -9,4 +9,4 @@ Where chaos gives way to clarity. I work at [ReBiz](https://rebiz.com/).
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/dan-chughtai) · [Hugging Face](https://huggingface.co/DAChughtai) · [GitLab](https://gitlab.com/DAChughtai) · [Google Developers](https://g.dev/dachughtai)
+[LinkedIn](https://www.linkedin.com/in/dan-chughtai) · [Hugging Face](https://huggingface.co/DAChughtai) · [Google Developers](https://g.dev/dachughtai)
