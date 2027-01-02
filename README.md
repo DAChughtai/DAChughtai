@@ -1,6 +1,6 @@
 # DAChughtai
 
-Where chaos gives way to clarity. I work in executive operations at [ReBiz](https://rebiz.com/). I find the cause of stubborn Windows problems, and I make complex projects easier to understand.
+Where chaos gives way to clarity.
 
 ## Active work
 
